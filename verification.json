@@ -1,0 +1,408 @@
+{
+  "status": "passes_frozen_numerical_protocol",
+  "execution_mode": "fresh_independent_DNS",
+  "candidate_sha256": "2ef5f23d55b2c12f4c526719084a40fec351cf24db86d0f8e71eddbd6309dee9",
+  "energy_exact": {
+    "exact_numerator": "1827607466311671086863873670338297",
+    "exact_denominator": "564076378490625000000000000000000000",
+    "value": 0.003240000000003627,
+    "lower": 0.003240000000003627,
+    "upper": 0.0032400000000036276
+  },
+  "runs": [
+    {
+      "label": "grid96",
+      "config": {
+        "nx": 96,
+        "nz": 192,
+        "dt": 0.005,
+        "end": 100,
+        "Re": 500.0,
+        "Pr": 1.0,
+        "J": 0.1,
+        "delta": 0.025,
+        "amplitude": 0.25,
+        "mode": 1,
+        "save_every": 1.0,
+        "coefficients": "candidate.json",
+        "track_step_extrema": true,
+        "frame_speed": 1.0
+      },
+      "final": {
+        "t": 100.0,
+        "K": 0.2647534036804178,
+        "P": -0.014134221800879452,
+        "B": -0.014134556603031534,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10167311496236904,
+        "scalar_variance_half": 0.00030439988944011245,
+        "buoyancy_mean": 3.3615086023372794e-16,
+        "b_min": -0.03457245750636531,
+        "b_max": 0.034945470170174124,
+        "divergence_max": 4.505463114135716e-15,
+        "cfl": 0.03790369386774679,
+        "perturbation_energy_discrete": 3.7721316509859765e-06,
+        "cfl_lab": 0.03815234876247431
+      },
+      "reported_final_ledgers": {
+        "t": 100.0,
+        "K": 0.2647534036804178,
+        "P": -0.014134221800879452,
+        "B": -0.014134556603031534,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10167311496236904,
+        "scalar_variance_half": 0.00030439988944011245,
+        "buoyancy_mean": 3.3615086023372794e-16,
+        "b_min": -0.03457245750636531,
+        "b_max": 0.034945470170174124,
+        "divergence_max": 4.505463114135716e-15,
+        "cfl": 0.03790369386774679,
+        "perturbation_energy_discrete": 3.7721316509859765e-06,
+        "cfl_lab": 0.03815234876247431,
+        "kinetic_budget_error": 1.3150581928966787e-07,
+        "potential_budget_error": -2.1534943966949882e-12,
+        "scalar_variance_budget_error": 1.64639142239114e-08,
+        "elapsed_seconds": 43.74069045800002
+      },
+      "sampled_peaks": {
+        "cfl": 0.1805868440593512,
+        "divergence": 1.465841337200402e-14,
+        "abs_b": 0.06924275694888707
+      },
+      "every_step_extrema": {
+        "max_abs_b": 0.06932600260591276,
+        "record_count": 20001,
+        "bound_pass": false
+      },
+      "observed_abs_b": 0.06932600260591276,
+      "diagnostics": {
+        "histogram_encloses_sorted_B": true,
+        "histogram_F_half_width": 3.370847453427654e-05,
+        "subcell_sorting_F_difference": 9.143446697959011e-06,
+        "heat_control_F_difference": 1.1801742512031156e-05
+      },
+      "wall_seconds": 43.75026454099998,
+      "trajectory_source_sha256": {
+        "solver.py": "de5986cb75d7570c4114ab0c17ce0ba0cfc404fc350b8938790498f5cf721ed3",
+        "coefficients.py": "4cd4e9c3eab88f66b6874401031bc912de4952675821307aa9693fb56c368ba1",
+        "verify.py": "910abfadfce121fa1ebfe868ae78531ad0c498b98080971b6de21a4df26eb7f4",
+        "solver_moving_frame.py": "12114b31922946c83f8dda71fdc14826cc3dfd8913211199ffde2c56fc2a3d77",
+        "solver_banded.py": "08ad85c277dd122a964ecf71455eea3037a4f7fbababcac999fff64ec5a3c015"
+      },
+      "trajectory_coordinate_frame": {
+        "speed": 1.0,
+        "coordinates": "x_prime=x-c*t",
+        "stored_velocity": "laboratory"
+      }
+    },
+    {
+      "label": "grid192",
+      "config": {
+        "nx": 192,
+        "nz": 384,
+        "dt": 0.005,
+        "end": 100,
+        "Re": 500.0,
+        "Pr": 1.0,
+        "J": 0.1,
+        "delta": 0.025,
+        "amplitude": 0.25,
+        "mode": 1,
+        "save_every": 1.0,
+        "coefficients": "candidate.json",
+        "track_step_extrema": true,
+        "frame_speed": 1.0
+      },
+      "final": {
+        "t": 100.0,
+        "K": 0.26471161032808643,
+        "P": -0.0140826565192403,
+        "B": -0.014082915952536622,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10495515528406271,
+        "scalar_variance_half": 0.0003021523376941032,
+        "buoyancy_mean": 2.868076146948321e-16,
+        "b_min": -0.034437597450496356,
+        "b_max": 0.03484292050402384,
+        "divergence_max": 1.055753893325611e-14,
+        "cfl": 0.07621087066955747,
+        "perturbation_energy_discrete": 3.8750890157969555e-06,
+        "cfl_lab": 0.07630709614097185
+      },
+      "reported_final_ledgers": {
+        "t": 100.0,
+        "K": 0.26471161032808643,
+        "P": -0.0140826565192403,
+        "B": -0.014082915952536622,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10495515528406271,
+        "scalar_variance_half": 0.0003021523376941032,
+        "buoyancy_mean": 2.868076146948321e-16,
+        "b_min": -0.034437597450496356,
+        "b_max": 0.03484292050402384,
+        "divergence_max": 1.055753893325611e-14,
+        "cfl": 0.07621087066955747,
+        "perturbation_energy_discrete": 3.8750890157969555e-06,
+        "cfl_lab": 0.07630709614097185,
+        "kinetic_budget_error": 1.2862046833150842e-07,
+        "potential_budget_error": -2.141842259106852e-12,
+        "scalar_variance_budget_error": 1.739217295540236e-08,
+        "elapsed_seconds": 154.88685254200004
+      },
+      "sampled_peaks": {
+        "cfl": 0.3839592185396449,
+        "divergence": 3.943373405590478e-14,
+        "abs_b": 0.055213888795076806
+      },
+      "every_step_extrema": {
+        "max_abs_b": 0.05571518901677817,
+        "record_count": 20001,
+        "bound_pass": false
+      },
+      "observed_abs_b": 0.05571518901677817,
+      "diagnostics": {
+        "histogram_encloses_sorted_B": true,
+        "histogram_F_half_width": 3.359335718507056e-05,
+        "subcell_sorting_F_difference": 2.12158061706111e-06,
+        "heat_control_F_difference": 2.9503454232457383e-06
+      },
+      "wall_seconds": 154.93144391700002,
+      "trajectory_source_sha256": {
+        "solver.py": "de5986cb75d7570c4114ab0c17ce0ba0cfc404fc350b8938790498f5cf721ed3",
+        "coefficients.py": "4cd4e9c3eab88f66b6874401031bc912de4952675821307aa9693fb56c368ba1",
+        "verify.py": "910abfadfce121fa1ebfe868ae78531ad0c498b98080971b6de21a4df26eb7f4",
+        "solver_moving_frame.py": "12114b31922946c83f8dda71fdc14826cc3dfd8913211199ffde2c56fc2a3d77",
+        "solver_banded.py": "08ad85c277dd122a964ecf71455eea3037a4f7fbababcac999fff64ec5a3c015"
+      },
+      "trajectory_coordinate_frame": {
+        "speed": 1.0,
+        "coordinates": "x_prime=x-c*t",
+        "stored_velocity": "laboratory"
+      }
+    },
+    {
+      "label": "grid384",
+      "config": {
+        "nx": 384,
+        "nz": 768,
+        "dt": 0.005,
+        "end": 100,
+        "Re": 500.0,
+        "Pr": 1.0,
+        "J": 0.1,
+        "delta": 0.025,
+        "amplitude": 0.25,
+        "mode": 1,
+        "save_every": 1.0,
+        "coefficients": "candidate.json",
+        "track_step_extrema": true,
+        "frame_speed": 1.0
+      },
+      "final": {
+        "t": 100.0,
+        "K": 0.26470827139133696,
+        "P": -0.014077298946766336,
+        "B": -0.014077527927648294,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10529759316523393,
+        "scalar_variance_half": 0.00030191583321213176,
+        "buoyancy_mean": 3.4231876592608995e-16,
+        "b_min": -0.03442482900655257,
+        "b_max": 0.03483219784863344,
+        "divergence_max": 2.198117710189274e-14,
+        "cfl": 0.1528158367766254,
+        "perturbation_energy_discrete": 3.871591133846323e-06,
+        "cfl_lab": 0.1526120988004951
+      },
+      "reported_final_ledgers": {
+        "t": 100.0,
+        "K": 0.26470827139133696,
+        "P": -0.014077298946766336,
+        "B": -0.014077527927648294,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10529759316523393,
+        "scalar_variance_half": 0.00030191583321213176,
+        "buoyancy_mean": 3.4231876592608995e-16,
+        "b_min": -0.03442482900655257,
+        "b_max": 0.03483219784863344,
+        "divergence_max": 2.198117710189274e-14,
+        "cfl": 0.1528158367766254,
+        "perturbation_energy_discrete": 3.871591133846323e-06,
+        "cfl_lab": 0.1526120988004951,
+        "kinetic_budget_error": 1.2835490259544002e-07,
+        "potential_budget_error": -2.2651359954384276e-12,
+        "scalar_variance_budget_error": 1.7811499616903793e-08,
+        "elapsed_seconds": 635.874119584
+      },
+      "sampled_peaks": {
+        "cfl": 0.780600952232366,
+        "divergence": 5.857814233678482e-14,
+        "abs_b": 0.05000019040554902
+      },
+      "every_step_extrema": {
+        "max_abs_b": 0.050000193386335975,
+        "record_count": 20001,
+        "bound_pass": true
+      },
+      "observed_abs_b": 0.050000193386335975,
+      "diagnostics": {
+        "histogram_encloses_sorted_B": true,
+        "histogram_F_half_width": 3.358196661066438e-05,
+        "subcell_sorting_F_difference": 4.963208372926375e-07,
+        "heat_control_F_difference": 7.375807177416242e-07
+      },
+      "wall_seconds": 636.089266209,
+      "trajectory_source_sha256": {
+        "solver.py": "de5986cb75d7570c4114ab0c17ce0ba0cfc404fc350b8938790498f5cf721ed3",
+        "coefficients.py": "4cd4e9c3eab88f66b6874401031bc912de4952675821307aa9693fb56c368ba1",
+        "verify.py": "910abfadfce121fa1ebfe868ae78531ad0c498b98080971b6de21a4df26eb7f4",
+        "solver_moving_frame.py": "12114b31922946c83f8dda71fdc14826cc3dfd8913211199ffde2c56fc2a3d77",
+        "solver_banded.py": "08ad85c277dd122a964ecf71455eea3037a4f7fbababcac999fff64ec5a3c015"
+      },
+      "trajectory_coordinate_frame": {
+        "speed": 1.0,
+        "coordinates": "x_prime=x-c*t",
+        "stored_velocity": "laboratory"
+      }
+    },
+    {
+      "label": "time384",
+      "config": {
+        "nx": 384,
+        "nz": 768,
+        "dt": 0.0025,
+        "end": 100,
+        "Re": 500.0,
+        "Pr": 1.0,
+        "J": 0.1,
+        "delta": 0.025,
+        "amplitude": 0.25,
+        "mode": 1,
+        "save_every": 1.0,
+        "coefficients": "candidate.json",
+        "track_step_extrema": true,
+        "frame_speed": 1.0
+      },
+      "final": {
+        "t": 100.0,
+        "K": 0.2647082789945697,
+        "P": -0.014077309101062153,
+        "B": -0.014077538078625504,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10529694801618589,
+        "scalar_variance_half": 0.00030191627517499987,
+        "buoyancy_mean": 4.456311862731532e-16,
+        "b_min": -0.03442485065831663,
+        "b_max": 0.03483222737828154,
+        "divergence_max": 2.2179483184954496e-14,
+        "cfl": 0.07640789702833552,
+        "perturbation_energy_discrete": 3.871595529623156e-06,
+        "cfl_lab": 0.07630602909125424
+      },
+      "reported_final_ledgers": {
+        "t": 100.0,
+        "K": 0.2647082789945697,
+        "P": -0.014077309101062153,
+        "B": -0.014077538078625504,
+        "B_lam_continuum": -0.015734313242155094,
+        "F_mix": 0.10529694801618589,
+        "scalar_variance_half": 0.00030191627517499987,
+        "buoyancy_mean": 4.456311862731532e-16,
+        "b_min": -0.03442485065831663,
+        "b_max": 0.03483222737828154,
+        "divergence_max": 2.2179483184954496e-14,
+        "cfl": 0.07640789702833552,
+        "perturbation_energy_discrete": 3.871595529623156e-06,
+        "cfl_lab": 0.07630602909125424,
+        "kinetic_budget_error": 3.063375941803059e-08,
+        "potential_budget_error": -8.011664248686046e-13,
+        "scalar_variance_budget_error": 4.45647406336399e-09,
+        "elapsed_seconds": 1584.7730416250001
+      },
+      "sampled_peaks": {
+        "cfl": 0.390292375726491,
+        "divergence": 6.701583732393601e-14,
+        "abs_b": 0.05000019623343396
+      },
+      "every_step_extrema": {
+        "max_abs_b": 0.050000199680695565,
+        "record_count": 40001,
+        "bound_pass": true
+      },
+      "observed_abs_b": 0.050000199680695565,
+      "diagnostics": {
+        "histogram_encloses_sorted_B": true,
+        "histogram_F_half_width": 3.358199142793978e-05,
+        "subcell_sorting_F_difference": 4.963163843657514e-07,
+        "heat_control_F_difference": 7.375807177416242e-07
+      },
+      "wall_seconds": 1584.9751796250002,
+      "trajectory_source_sha256": {
+        "solver.py": "de5986cb75d7570c4114ab0c17ce0ba0cfc404fc350b8938790498f5cf721ed3",
+        "coefficients.py": "4cd4e9c3eab88f66b6874401031bc912de4952675821307aa9693fb56c368ba1",
+        "verify.py": "910abfadfce121fa1ebfe868ae78531ad0c498b98080971b6de21a4df26eb7f4",
+        "solver_moving_frame.py": "12114b31922946c83f8dda71fdc14826cc3dfd8913211199ffde2c56fc2a3d77",
+        "solver_banded.py": "08ad85c277dd122a964ecf71455eea3037a4f7fbababcac999fff64ec5a3c015"
+      },
+      "trajectory_coordinate_frame": {
+        "speed": 1.0,
+        "coordinates": "x_prime=x-c*t",
+        "stored_velocity": "laboratory"
+      }
+    }
+  ],
+  "cutoff_sha256": "b5c2c7f84f3e59c8c677eddc2740039906e30af0be56ce59362a9d920c6a4875",
+  "cutoff_energy_exact": {
+    "exact_numerator": "13078383775488278041661304790503628761998935535268930606270530655698345805707",
+    "exact_denominator": "1819601220937500000000000000000000000000000000000000000000000000000000000000000",
+    "value": 0.007187499999999999,
+    "lower": 0.007187499999999998,
+    "upper": 0.007187499999999999
+  },
+  "source_sha256": {
+    "solver.py": "de5986cb75d7570c4114ab0c17ce0ba0cfc404fc350b8938790498f5cf721ed3",
+    "coefficients.py": "4cd4e9c3eab88f66b6874401031bc912de4952675821307aa9693fb56c368ba1",
+    "verify.py": "910abfadfce121fa1ebfe868ae78531ad0c498b98080971b6de21a4df26eb7f4",
+    "solver_moving_frame.py": "12114b31922946c83f8dda71fdc14826cc3dfd8913211199ffde2c56fc2a3d77",
+    "solver_banded.py": "08ad85c277dd122a964ecf71455eea3037a4f7fbababcac999fff64ec5a3c015"
+  },
+  "frame_speed": 1.0,
+  "stored_velocity_frame": "laboratory",
+  "backend": "moving-coordinate banded LAPACK coupled Stokes; FFT/DCT diffusion",
+  "space_differences": [
+    0.0032820403216936717,
+    0.0003424378811712203
+  ],
+  "time_difference": 6.45149048045246e-07,
+  "F_cons": 0.10029694801618588,
+  "checks": {
+    "spatial_difference_decreases": true,
+    "last_space_difference_below_001": true,
+    "time_difference_below_001": true,
+    "F_cons_at_least_010": true,
+    "sampled_buoyancy_bound": true,
+    "sampled_divergence": true,
+    "final_buoyancy_mass": true,
+    "kinetic_ledger": true,
+    "scalar_variance_ledger": true,
+    "independent_histogram": true,
+    "subcell_sorting": true,
+    "heat_control": true,
+    "energy_below_cutoff": true
+  },
+  "temporal_refinement_history": [
+    {
+      "dt": 0.005,
+      "F_mix": 0.10529759316523393,
+      "kinetic_ledger_residual": 1.2835490259544002e-07,
+      "kinetic_ledger_tolerance": 3.2400000000036276e-08
+    },
+    {
+      "dt": 0.0025,
+      "F_mix": 0.10529694801618589,
+      "kinetic_ledger_residual": 3.063375941803059e-08,
+      "kinetic_ledger_tolerance": 3.2400000000036276e-08
+    }
+  ],
+  "scope": "Numerical feasibility and optional strict energy improvement; not a global minimum or a rigorous PDE certificate."
+}

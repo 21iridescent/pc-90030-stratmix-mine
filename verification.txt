@@ -1,0 +1,27 @@
+=== PC-90030 (StratMix-MinE) OFFLINE & DUAL-IMPLEMENTATION AUDIT ===
+candidate.json SHA-256 : 2ef5f23d55b2c12f4c526719084a40fec351cf24db86d0f8e71eddbd6309dee9
+Exact rational E_0     : 1827607466311671086863873670338297 / 564076378490625000000000000000000000
+Float E_0              : 0.003240000000004
+80-pt GL quadrature    : 0.003240000000004 (|diff| = 4.770e-18)
+Cutoff E_ref           : 0.007187500000000
+Energy reduction       : -54.9217% vs E_ref
+Mode energy fractions  : n=1: 3.70%, n=2: 2.08%, n=3: 0.66%, n=4: 4.81%, n=5: 19.86%, n=6: 32.59%, n=7: 26.02%, n=8: 10.29%
+Vertical z-parity      : even=92.91%, odd=7.09%
+Kinematic checks       : wall_psi=0.0e+00, wall_u=0.0e+00, xmean=1.52e-17, div=0.00e+00
+
+Official verify.py     : passes_frozen_numerical_protocol (fresh_independent_DNS, 13/13 checks PASS)
+F_cons                 : 0.1002969480 >= 0.10
+Spatial diffs          : d1=0.00328204 -> d2=0.00034244 (< 0.001)
+Temporal diff          : dt_diff=6.451e-07 (< 0.001)
+time384 kinetic ledger : 3.063376e-08 < 3.240000e-08 (5.45% margin)
+time384 svar ledger    : 4.456474e-09 < 1.0e-7
+time384 every-step |b| : 0.0500001997 <= 0.050001 (40,001 steps)
+
+Dual-implementation Python vs C++17/Accelerate/NEON agreement:
+  grid96  : |dF_mix|=6.022e-12, |dkin|=3.747e-13, |d|b||=4.820e-14
+  grid192 : |dF_mix|=8.761e-12, |dkin|=5.478e-13, |d|b||=5.155e-14
+  grid384 : |dF_mix|=1.841e-11, |dkin|=2.477e-13, |d|b||=4.784e-14
+  time384 : |dF_mix|=2.000e-11, |dkin|=6.326e-13, |d|b||=5.186e-14
+
+Adversarial negative controls: 3/3 REJECTED as expected.
+OVERALL VERDICT: ALL CHECKS PASSED.
